@@ -1,0 +1,22 @@
+BERNA TÜRKKAN — ÜCRETSİZ WEB SİTESİ
+
+DOSYALAR
+- index.html: Tek sayfalık, mobil uyumlu, Türkçe/İngilizce kişisel web sitesi.
+
+ÜCRETSİZ YAYINLAMA (GitHub Pages)
+1. github.com adresinde ücretsiz hesap açın.
+2. New repository seçin. Depo adı: berna-turkkan-site
+3. Public seçin ve Create repository'ye basın.
+4. Add file > Upload files ile index.html dosyasını yükleyin.
+5. Commit changes seçin.
+6. Settings > Pages bölümüne girin.
+7. Build and deployment altında Deploy from a branch seçin.
+8. Branch: main, folder: /(root) seçip Save'e basın.
+9. Birkaç dakika sonra GitHub size ücretsiz bir *.github.io adresi verir.
+
+ÖNEMLİ
+- GitHub Pages ile temel statik siteyi ücretsiz yayımlayabilirsiniz.
+- bernaturkkan.com gibi özel alan adı (domain) genellikle ayrıca ücretlidir. Alan adınız varsa GitHub Pages'e bağlanabilir.
+- Yayına almadan önce e-posta adresini doğrulayın; fotoğraf, sosyal medya, ayrıntılı filmografi ve proje görsellerini ekleyin.
+- Bu sürümde sunucu, üyelik, ödeme veya öğrenci paneli bulunmaz. Bunlar ayrı bir web uygulaması gerektirir.
+- Google Fonts internet bağlantısı olduğunda yüklenir; bağlantı yoksa sistem yazı tipleri kullanılır.
